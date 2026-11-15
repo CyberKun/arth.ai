@@ -5,6 +5,15 @@
 
 Built for **Fetch-A-Thon 3.0** with Fetch.ai uAgents, ASI1, ASI:One and the Agent Payment Protocol.
 
+
+## Achievement and contribution
+
+**1st place nationally, Fetch-A-Thon 3.0 (2026).** Arth is a team-built project.
+
+This fork is maintained by [Aditya Singh Bakawat](https://github.com/CyberKun). My contribution focused on **multi-agent orchestration and protocol integration**: connecting agent workflows with Fetch.ai uAgents, Agentverse, and ASI:One, including structured messages and inter-agent routing.
+
+See the [original team repository](https://github.com/suppiyush/arth.ai) and its contributor history for shared project credit. This description identifies my contribution area, not sole authorship of the application.
+
 ## The problem
 
 India has millions of small shops (kiranas, hardware and building-material stores) that still run on a paper *khata*.
